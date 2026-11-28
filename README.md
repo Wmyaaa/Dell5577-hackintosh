@@ -20,6 +20,7 @@ Dell5577配置：
 |![pic1](https://github.com/Wmyaaa/Dell5577-hackintosh/blob/master/pic/download.jpg)|![pic2](https://github.com/Wmyaaa/Dell5577-hackintosh/blob/master/pic/download-1.jpg)|![pic2](https://github.com/Wmyaaa/Dell5577-hackintosh/blob/master/pic/download-2.png)|
 </br>
 ------------------------假把意思分割线-----------------------
+
 ### 2026/11/28
 * 修复了因移除电池导致触控板被系统识别失败未加载的问题.(没有轻点和拖移可咋办啊😭)
 * 目前版本为monterey 12.7.6
